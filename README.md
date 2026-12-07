@@ -177,20 +177,6 @@ An Android productivity application featuring:
 ---
 
 
-## 🧠 Problem Solving
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/kartavya_kamone?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
-</p>
-
-- 150+ LeetCode problems solved.
-- Practicing Data Structures and Algorithms.
-- Strengthening problem-solving and coding fundamentals.
-
-**LeetCode:** [View My Profile](https://leetcode.com/u/kartavya_kamone/)
-
----
-
 ## 📚 Beyond Coding
 
 ### ✍️ Author – The Wrong Version of Me
